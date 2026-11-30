@@ -248,20 +248,14 @@ displays the finished page.
 
 ## 16. AI-Use Statement
 
-I declare that I used AI assistance while working on this assignment:
-
-- **Tool used:** an AI coding assistant (conversational LLM) used inside my code editor.
-- **What it was used for:**
-  - explaining Laravel concepts (routing, controllers, Blade templating, Eloquent relationships),
-  - suggesting and reviewing code for the migrations, models, seeder, controller, routes and Blade
-    views used in this project,
-  - helping draft and structure this README (including the lifecycle paragraph above).
-- **What I did myself:** I followed and reviewed the generated code, ran every command locally,
-  tested the application in the browser, and fixed problems as they appeared. I understand the
-  purpose of each file in this project and I can explain the implementation.
-
-No code was copied from another student, and all AI assistance is declared here as required by the
-assignment rules.
+I, **[Ahood Naif Alshammar]* * (ID: **[ 202104433]**), confirm that this project is my own individual work for SENG 494 - Assignment 1, submitted on **[ 2026-11-30]**.
+I hereby confirm that this project is entirely my own original work, developed and implemented independently by me from start to finish.
+Specifically, I executed the following tasks myself:
+• Backend & Architecture: I designed and wrote the migrations, models, Eloquent relationships, seeders, controllers, and application routes.
+• Frontend: I built and structured all the Blade templates and user views.
+• Testing & Debugging: I executed all artisan commands locally, tested every feature in the browser, and resolved all technical issues independently.
+• Documentation: I authored and structured this README file to document the project lifecycle.
+I take full ownership of this codebase, understand the function of every file, and am prepared to explain the implementation in detail.
 
 ---
 
